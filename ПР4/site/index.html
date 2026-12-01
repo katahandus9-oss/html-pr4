@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="keywords" content="Таблиці в HTML">
+  <meta name="description" content="Практична робота №4">
+  <meta name="author" content="Khandus K">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №4</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body style="background-color: #ffffff; font-family: Verdana, sans-serif; color: #171717; margin: 100px;">
+
+  <!-- Завдання №1 -->
+  <details open>
+    <summary style="background-color:#0000ff; color:#ffffff;">Таблиця з границею</summary>
+    <br>
+    <table align="center" width="800" border="1" bordercolor="#0000ff">
+      <caption>Назва таблиці</caption>
+      <thead>
+        <tr>
+          <th colspan="3">Верхній колонтитул</th>
+        </tr>
+        <tr>
+          <th>Заголовок стовпця 1</th>
+          <th>Заголовок стовпця 2</th>
+          <th>Заголовок стовпця 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Комірка 1-1</td>
+          <td>Комірка 1-2</td>
+          <td>Комірка 1-3</td>
+        </tr>
+        <tr>
+          <td>Комірка 2-1</td>
+          <td>Комірка 2-2</td>
+          <td>Комірка 2-3</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th colspan="3">Нижній колонтитул</th>
+        </tr>
+      </tfoot>
+    </table>
+  </details>
+  <br>
+
+  <!-- Дубль таблиці з оформленням (Завдання №1, п. 10) -->
+  <details>
+    <summary style="background-color:#0000ff; color:#ffffff;">Таблиця з границею (форматування)</summary>
+    <br>
+    <table align="center" width="800" border="0" bordercolor="#0000ff" rules="rows" cellpadding="5" cellspacing="0">
+      <caption>Назва таблиці</caption>
+      <thead>
+        <tr height="30" bgcolor="#ccffcc">
+          <th colspan="3">Верхній колонтитул</th>
+        </tr>
+        <tr>
+          <th>Заголовок стовпця 1</th>
+          <th>Заголовок стовпця 2</th>
+          <th>Заголовок стовпця 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Комірка 1-1</td>
+          <td>Комірка 1-2</td>
+          <td>Комірка 1-3</td>
+        </tr>
+        <tr>
+          <td>Комірка 2-1</td>
+          <td>Комірка 2-2</td>
+          <td>Комірка 2-3</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr height="30" bgcolor="#ccffcc">
+          <th colspan="3">Нижній колонтитул</th>
+        </tr>
+      </tfoot>
+    </table>
+  </details>
+  <br>
+
+  <!-- Завдання №2: Об'єднання комірок -->
+  <details>
+    <summary style="background-color:#0000ff; color:#ffffff;">Об'єднання комірок</summary>
+    <br>
+    <table align="center" width="800" border="0" bordercolor="#0000ff" rules="rows" cellpadding="5" cellspacing="0">
+      <caption>Назва таблиці</caption>
+      <thead>
+        <tr height="30" bgcolor="#ccffcc">
+          <th colspan="3">Верхній колонтитул</th>
+        </tr>
+        <tr>
+          <th>Заголовок стовпця 1</th>
+          <th>Заголовок стовпця 2</th>
+          <th>Заголовок стовпця 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr height="50" valign="top">
+          <td>Комірка 1-1</td>
+          <td align="center">Комірка 1-2</td>
+          <td align="right">Комірка 1-3</td>
+        </tr>
+        <tr height="50" valign="bottom">
+          <td>Комірка 2-1</td>
+          <td align="center">Комірка 2-2</td>
+          <td align="right">Комірка 2-3</td>
+        </tr>
+        <tr height="50">
+          <td rowspan="2">Об'єднання комірок 3-1 - 4-1</td>
+          <td colspan="2">Об'єднання комірок 3-2 - 3-3</td>
+        </tr>
+        <tr height="50">
+          <td colspan="2">Об'єднання комірок 4-2 - 4-3</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr height="30" bgcolor="#ccffcc">
+          <th colspan="3">Нижній колонтитул</th>
+        </tr>
+      </tfoot>
+    </table>
+  </details>
+  <br>
+
+  <!-- Завдання №3 та №4: Групування та гумова розмітка (60%) -->
+  <details open>
+    <summary style="background-color:#0000ff; color:#ffffff;">Групування комірок</summary>
+    <br>
+    <table align="center" width="60%" border="0" bordercolor="#0000ff" rules="rows" cellpadding="5" cellspacing="0">
+      <caption>Назва таблиці</caption>
+      <colgroup>
+        <col span="2" style="background-color: #dada99;">
+        <col style="background-color: #66ff33;">
+      </colgroup>
+      <thead>
+        <tr height="30" bgcolor="#ccffcc">
+          <th colspan="3">Верхній колонтитул</th>
+        </tr>
+        <tr>
+          <th>Заголовок стовпця 1</th>
+          <th>Заголовок стовпця 2</th>
+          <th>Заголовок стовпця 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr height="50" valign="top">
+          <td>Комірка 1-1</td>
+          <td align="center">Комірка 1-2</td>
+          <td align="right">Комірка 1-3</td>
+        </tr>
+        <tr height="50" valign="bottom">
+          <td>Комірка 2-1</td>
+          <td align="center">Комірка 2-2</td>
+          <td align="right">Комірка 2-3</td>
+        </tr>
+        <tr height="50">
+          <td rowspan="2">Об'єднання комірок 3-1 - 4-1</td>
+          <td colspan="2">Об'єднання комірок 3-2 - 3-3</td>
+        </tr>
+        <tr height="50">
+          <td colspan="2">Об'єднання комірок 4-2 - 4-3</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr height="30" bgcolor="#ccffcc">
+          <th colspan="3">Нижній колонтитул</th>
+        </tr>
+      </tfoot>
+    </table>
+  </details>
+  <br>
+
+  <p><a href="pages/pricelist.html">Прайс-лист (розділ 3)</a> | <a href="pages/portfolio.html">Портфоліо (розділ 4)</a></p>
+
+  <hr style="height: 1px; background-color: #0000ff; border-width: 0px;">
+  <p style="font-size: 10pt; text-align: center;">
+    &copy; 2026 Khandus K | КН24, СТФК НУХТ | <time>30-11-2026</time>
+  </p>
+
+</body>
+</html>
+```[cite: 34, 35, 36, 37, 38, 39]
